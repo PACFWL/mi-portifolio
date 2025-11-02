@@ -37,6 +37,20 @@ a {
 
 @media (prefers-color-scheme: dark) {
   html {
-    color-scheme: dark;
+    color-scheme: light;
   }
+}
+
+dl {
+  margin: 1rem 0;
+}
+
+dt {
+  font-weight: bold;
+  color: #ffea00;
+}
+
+dd {
+  margin-left: 1rem;
+  color: #fbfbfb;
 }

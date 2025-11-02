@@ -1,66 +1,63 @@
 import Image from "next/image";
-import styles from "./page.module.css";
+import Link from "next/link";
+import styles from "./HomePage.module.css";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <main className={styles.homePage}>
+     
+      <section className={styles.hero}>
+        <figure>
+          <Image
+            className={styles.profile}
+            src="/foto3.jpeg"
+            alt="Foto de perfil de B"
+            width={160}
+            height={160}
+            priority
+          />
+          <figcaption>Foto de perfil de B</figcaption>
+        </figure>
+
+        <h1>
+          Olá, eu sou <span className={styles.highlight}>B</span> 👋
+        </h1>
+        <p>
+          Desenvolvedor Full Stack apaixonado por criar experiências digitais
+          incríveis.
+        </p>
+      </section>
+
+  
+      <section className={styles.section} aria-labelledby="projects-title">
+        <h2 id="projects-title">🚀 Projetos em Destaque</h2>
+        <ul className={styles.projects}>
+          <li>
+            <article>
+              <strong>Agendify</strong> — App de agendamento com React Native + Spring Boot
+            </article>
+          </li>
+          <li>
+            <article>
+              <strong>MusicAPI</strong> — API para gerenciamento de músicas com MongoDB
+            </article>
+          </li>
+          <li>
+            <article>
+              <strong>Portfólio</strong> — Este site 😉
+            </article>
+          </li>
+        </ul>
+      </section>
+
+     
+      <section className={styles.contactSection}>
+        <h2>📬 Vamos conversar?</h2>
+        <p>Você pode entrar em contato comigo diretamente pela página abaixo:</p>
+        <Link href="/contact" className={styles.contactButton}>
+          Ir para Contato
+        </Link>
+      </section>
+    </main>
   );
 }
